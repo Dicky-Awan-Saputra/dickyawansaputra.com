@@ -1,0 +1,17 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base; /* stylelint-disable-line at-rule-no-unknown */
+@tailwind components; /* stylelint-disable-line at-rule-no-unknown */
+@tailwind utilities; /* stylelint-disable-line at-rule-no-unknown */
+
+/* Global styles */
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+}
+
+/* stylelint-enable at-rule-no-unknown */
